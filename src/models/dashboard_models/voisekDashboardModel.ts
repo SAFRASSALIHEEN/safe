@@ -1,0 +1,59 @@
+
+export interface VoisekDashboardModel {
+    calls: CallsData;
+    anti_vishing: AntiVishingData;
+    johndoes: JohndoeeData;
+    blacklist: BlacklistData;
+    top_5_reported_number: Top5ReportedNumberData;
+}
+
+
+export interface CallsData {
+    total_calls: number;
+    manual_verifications: ManualVerifications;
+}
+
+export interface ManualVerifications {
+    total: number;
+    positive_verifications: number;
+    negative_verifications: number;
+}
+
+export interface AntiVishingData {
+    blocked_calls: number;
+    numbers_reported: number;
+    total_active_blacklist: number;
+}
+
+
+export interface CountAndChange {
+    count: number;
+    change_percent: string; // e.g., "+100.00%" or "N/A"
+}
+
+export interface JohndoeeData {
+    registered_johndoe: CountAndChange;
+    deleted_johndoe: CountAndChange;
+    active_johndoe: CountAndChange;
+    disabled_johndoe: CountAndChange;
+}
+
+export interface BlacklistData {
+    blacklist_by_month: BlacklistByMonth[];
+}
+
+
+export interface BlacklistByMonth {
+    month: string;
+    blacklistCount: number;
+}
+
+export interface Top5ReportedNumberData {
+    top_5_reported_numbers: TopReportedNumber[];
+}
+
+export interface TopReportedNumber {
+    number: string;
+    count: number;
+    latest_reported_date: string
+}

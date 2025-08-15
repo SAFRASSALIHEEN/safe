@@ -1,0 +1,32 @@
+{
+  "projects": {
+    "default": "develop-voisekb2c",
+    "dev": "develop-voisekb2c",
+    "stage": "stage-voisekb2c",
+    "prod": "prod-voisekb2c"
+  },
+  "targets": {
+    "develop-voisekb2c": {
+      "hosting": {
+        "dev": [
+          "develop-voisekb2c"
+        ]
+      }
+    },
+    "stage-voisekb2c": {
+      "hosting": {
+
+        "stage": [
+          "stage-voisekb2c"
+        ]
+      }
+    },
+    "prod-voisekb2c": {
+      "hosting": {
+        "prod": [
+          "prod-voisekb2c"
+        ]
+      }
+    }
+  }
+}

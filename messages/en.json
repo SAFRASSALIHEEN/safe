@@ -1,0 +1,30 @@
+{
+    "HomePage": {
+        "title": "Hello world!",
+        "about": "Go to the about page",
+        "description": "This is the description of the home page"
+    },
+    "AboutPage": {
+        "title": "About us",
+        "description": "This is the description of the about page"
+    },
+    "LoginPage": {
+        "title": "Login Page",
+        "email": "Email",
+        "email_placeholder": "Enter your email",
+        "password": "Password",
+        "password_placeholder": "Enter your password",
+        "logging_in": "Logging in...",
+        "login_button": "Login",
+        "tagline": "The most effective service to neutralize risky calls and messages."
+    },
+    "auth": {
+        "welcome": "Welcome",
+        "guest": "Guest",
+        "login": "Login",
+        "logging_in": "Logging in...",
+        "login_button": "Login",
+        "logout": "Logout",
+        "logging_out": "Logging out..."
+    }
+}

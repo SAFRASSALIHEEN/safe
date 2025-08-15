@@ -1,0 +1,11 @@
+{
+  "HomePage": {
+    "title": "Welcome",
+    "greeting": "Hello World!",
+    "description": "This is a demo for Next.js multi-language support."
+  },
+  "Navigation": {
+     "home": "Home",
+     "about": "About"
+  }
+}

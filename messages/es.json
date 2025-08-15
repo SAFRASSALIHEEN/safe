@@ -1,0 +1,30 @@
+{
+    "HomePage": {
+        "title": "¡Hola Mundo!",
+        "about": "Bienvenido a nuestro sitio web.",
+        "description": "Este es un sitio web de ejemplo para Next.js"
+    },
+    "AboutPage": {
+        "title": "Acerca de",
+        "description": "Esta es una página de ejemplo. Puedes encontrar más información sobre cómo personalizar tu sitio en <a href='https://nextjs.org/docs#customizing-the-configration'>Configuración personalizada</a> de Next.js."
+    },
+    "LoginPage": {
+        "title": "Iniciar sesión",
+        "email": "Correo electrónico",
+        "email_placeholder": "Introduce tu correo electrónico",
+        "password": "Contraseña",
+        "password_placeholder": "Introduce tu contraseña",
+        "logging_in": "Iniciando sesión...",
+        "login_button": "Iniciar sesión",
+        "tagline": "El servicio más efectivo para neutralizar llamadas y mensajes de riesgo."
+    },
+    "auth": {
+        "welcome": "Bienvenido",
+        "guest": "Invitado",
+        "login": "Iniciar sesión",
+        "logging_in": "Iniciando sesión...",
+        "login_button": "Iniciar sesión",
+        "logout": "Cerrar sesión",
+        "logging_out": "Cerrando sesión..."
+    }
+}
